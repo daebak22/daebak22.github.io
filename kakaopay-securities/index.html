@@ -9,33 +9,32 @@
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
   body{font-family:Pretendard,'맑은 고딕',sans-serif;color:#000;background:#fff;line-height:1.8;font-size:15.5px;word-break:keep-all}
-  .wrap{display:flex;max-width:860px;margin:0 auto;gap:44px;padding:64px 40px}
-  /* 세로 사이드바 목차 */
-  nav{width:210px;flex-shrink:0;position:sticky;top:56px;align-self:flex-start}
-  nav .name{font-size:21px;font-weight:700}
-  nav .school{font-size:13.5px;margin:4px 0 26px}
-  nav a{display:block;padding:6px 0 6px 12px;border-left:2px solid #e5e5e5;color:#000;text-decoration:none;font-size:14.5px}
-  nav a.on{font-weight:700;border-left-color:#000}
+  .wrap{max-width:760px;margin:0 auto;padding:64px 40px}
+  header{margin-bottom:56px;padding-bottom:24px;border-bottom:1px solid #000}
+  header .name{font-size:24px;font-weight:700}
+  header .school{font-size:14px;margin:4px 0 18px}
+  nav{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.5px}
+  nav a{color:#000;text-decoration:none}
+  nav a:hover{text-decoration:underline}
+  nav a.on{font-weight:700}
   main{flex:1;min-width:0}
   section{padding:0 0 48px;margin-bottom:48px;border-bottom:1px solid #e5e5e5;scroll-margin-top:32px}
   section:last-child{border-bottom:none}
   h2{font-size:20px;font-weight:700;line-height:1.4}
+  h2 + p{margin-top:14px}
   .meta{font-size:14px;margin:4px 0 18px}
   figure{margin:0 0 18px}
   figure img{display:block;width:100%;border:1px solid #e5e5e5}
   figure.narrow img{width:45%;margin:0 auto}
   .ph{border:1px dashed #999;padding:48px 16px;text-align:center;font-size:13.5px}
-  @media (max-width:820px){
-    .wrap{flex-direction:column;gap:24px;padding:28px 18px}
-    nav{position:static;width:100%}
-  }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <nav>
+  <header>
     <div class="name">전서연</div>
-    <div class="school">건국대학교 부동산학과<br>2027.02 졸업예정<br><br>카카오페이증권<br>디지털지점 고객지원 지원</div>
+    <div class="school">건국대학교 부동산학과 · 2027.02 졸업예정 · 카카오페이증권 디지털지점 고객지원 지원</div>
+    <nav>
     <a href="#s0">자기소개</a>
     <a href="#s1">1. 대한전문건설협회 인턴</a>
     <a href="#s2">2. AI 공모전 대상</a>
@@ -43,7 +42,8 @@
     <a href="#s4">4. 경제학회 KUFA</a>
     <a href="#s5">5. 부동산학회 SUN</a>
     <a href="#s6">6. 차 동아리 다정회</a>
-  </nav>
+    </nav>
+  </header>
 
   <main>
     <section id="s0">
